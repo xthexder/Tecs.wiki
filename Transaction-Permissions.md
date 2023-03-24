@@ -16,7 +16,6 @@ Here is a list of which permissions are required for each API function:
     - `Get()`: Requires read permission for the component being retrieved. If write access is requested (by returning a non-const reference), write permission is also required.
     - `GetPrevious()`: Requires read permission for the component being retrieved.
     - `Set()`: Requires write permission for the component being modified or set.
-
     - `Unset()`: Requires Tecs::AddRemove permission to remove components from an entity.
     - `Destroy()`: Requires Tecs::AddRemove permission to destroy an entity.
 
